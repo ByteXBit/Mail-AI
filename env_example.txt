@@ -1,0 +1,9 @@
+# OpenAI API Key
+OPENAI_API_KEY=your_openai_api_key_here
+
+# LangSmith API Key (for testing)
+LANGSMITH_API_KEY=your_langsmith_api_key_here
+LANGSMITH_PROJECT=email-agent-project
+
+# Email Service Configuration
+EMAIL_SERVICE_API_KEY=your_email_service_key_here

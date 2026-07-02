@@ -1,0 +1,152 @@
+{
+  "entries": [
+    {
+      "context": "Subject: Meeting Request, Content: Hi, I would like to schedule a meeting to discuss the Q4 project timeline. Are you available next Tuesday at 2 PM?...",
+      "preference": "Approved response style for emails about: Meeting Request",
+      "confidence": 0.8,
+      "source": "human_feedback",
+      "created_at": "2025-10-10 11:48:47.064151"
+    },
+    {
+      "context": "Subject: Meeting Request, Content: Hi, I would like to schedule a meeting to discuss the Q4 project timeline. Are you available next Tuesday at 2 PM?...",
+      "preference": "Human edits suggest: Thank you for your email. I appreciate your message and will respond accordingly. Best regards....",
+      "confidence": 0.9,
+      "source": "human_edits",
+      "created_at": "2025-10-10 11:48:47.068570"
+    },
+    {
+      "context": "General feedback for email responses",
+      "preference": "Feedback notes: Minor tone adjustment...",
+      "confidence": 0.7,
+      "source": "feedback_notes",
+      "created_at": "2025-10-10 11:48:47.076758"
+    },
+    {
+      "context": "Subject: Urgent: System Issue, Content: Hello, we're experiencing a critical issue with our system. The login functionality is not working. Can you please help us resolve this ASAP?...",
+      "preference": "Approved response style for emails about: Urgent: System Issue",
+      "confidence": 0.8,
+      "source": "human_feedback",
+      "created_at": "2025-10-10 11:48:47.117200"
+    },
+    {
+      "context": "General feedback for email responses",
+      "preference": "Feedback notes: Good response, no changes needed...",
+      "confidence": 0.7,
+      "source": "feedback_notes",
+      "created_at": "2025-10-10 11:48:47.119201"
+    },
+    {
+      "context": "Subject: Partnership Proposal, Content: Good morning, I hope this email finds you well. We would like to propose a partnership opportunity between our companies. Would you be interested in discussing this further?...",
+      "preference": "Approved response style for emails about: Partnership Proposal",
+      "confidence": 0.8,
+      "source": "human_feedback",
+      "created_at": "2025-10-10 11:48:47.148560"
+    },
+    {
+      "context": "General feedback for email responses",
+      "preference": "Feedback notes: Perfect response, matches our communication style...",
+      "confidence": 0.7,
+      "source": "feedback_notes",
+      "created_at": "2025-10-10 11:48:47.149555"
+    },
+    {
+      "context": "Subject: leave for today, Content: lauseifbviuslgrfnaskrgjfvcskughvnlieugh...",
+      "preference": "Approved response style for emails about: leave for today",
+      "confidence": 0.8,
+      "source": "human_feedback",
+      "created_at": "2025-10-10 11:49:24.600740"
+    },
+    {
+      "context": "General feedback for email responses",
+      "preference": "Feedback notes: Good response, no changes needed...",
+      "confidence": 0.7,
+      "source": "feedback_notes",
+      "created_at": "2025-10-10 11:49:24.605733"
+    },
+    {
+      "context": "Subject: Meeting Request, Content: Hi, I would like to schedule a meeting to discuss the Q4 project timeline. Are you available next Tuesday at 2 PM?...",
+      "preference": "Approved response style for emails about: Meeting Request",
+      "confidence": 0.8,
+      "source": "human_feedback",
+      "created_at": "2025-10-10 11:50:00.456390"
+    },
+    {
+      "context": "Subject: Meeting Request, Content: Hi, I would like to schedule a meeting to discuss the Q4 project timeline. Are you available next Tuesday at 2 PM?...",
+      "preference": "Human edits suggest: Thank you for your email. I appreciate your message and will respond accordingly. Best regards....",
+      "confidence": 0.9,
+      "source": "human_edits",
+      "created_at": "2025-10-10 11:50:00.457390"
+    },
+    {
+      "context": "General feedback for email responses",
+      "preference": "Feedback notes: Minor tone adjustment...",
+      "confidence": 0.7,
+      "source": "feedback_notes",
+      "created_at": "2025-10-10 11:50:00.458387"
+    },
+    {
+      "context": "General feedback for email responses",
+      "preference": "Feedback notes: Response too generic, needs more specific information...",
+      "confidence": 0.7,
+      "source": "feedback_notes",
+      "created_at": "2025-10-10 11:50:00.479545"
+    },
+    {
+      "context": "Subject: Partnership Proposal, Content: Good morning, I hope this email finds you well. We would like to propose a partnership opportunity between our companies. Would you be interested in discussing this further?...",
+      "preference": "Approved response style for emails about: Partnership Proposal",
+      "confidence": 0.8,
+      "source": "human_feedback",
+      "created_at": "2025-10-10 11:50:00.503580"
+    },
+    {
+      "context": "General feedback for email responses",
+      "preference": "Feedback notes: Perfect response, matches our communication style...",
+      "confidence": 0.7,
+      "source": "feedback_notes",
+      "created_at": "2025-10-10 11:50:00.507630"
+    },
+    {
+      "context": "Subject: Meeting Request, Content: Hi, I would like to schedule a meeting to discuss the Q4 project timeline. Are you available next Tuesday at 2 PM?...",
+      "preference": "Approved response style for emails about: Meeting Request",
+      "confidence": 0.8,
+      "source": "human_feedback",
+      "created_at": "2025-10-10 12:01:18.386756"
+    },
+    {
+      "context": "General feedback for email responses",
+      "preference": "Feedback notes: ask details regarding meeting request...",
+      "confidence": 0.7,
+      "source": "feedback_notes",
+      "created_at": "2025-10-10 12:01:18.390766"
+    },
+    {
+      "context": "Subject: Urgent: System Issue, Content: Hello, we're experiencing a critical issue with our system. The login functionality is not working. Can you please help us resolve this ASAP?...",
+      "preference": "Approved response style for emails about: Urgent: System Issue",
+      "confidence": 0.8,
+      "source": "human_feedback",
+      "created_at": "2025-10-10 12:01:57.381474"
+    },
+    {
+      "context": "General feedback for email responses",
+      "preference": "Feedback notes: no...",
+      "confidence": 0.7,
+      "source": "feedback_notes",
+      "created_at": "2025-10-10 12:01:57.383474"
+    },
+    {
+      "context": "Subject: Partnership Proposal, Content: Good morning, I hope this email finds you well. We would like to propose a partnership opportunity between our companies. Would you be interested in discussing this further?...",
+      "preference": "Approved response style for emails about: Partnership Proposal",
+      "confidence": 0.8,
+      "source": "human_feedback",
+      "created_at": "2025-10-10 12:02:02.237269"
+    },
+    {
+      "context": "General feedback for email responses",
+      "preference": "Feedback notes: no...",
+      "confidence": 0.7,
+      "source": "feedback_notes",
+      "created_at": "2025-10-10 12:02:02.239278"
+    }
+  ],
+  "last_updated": "2025-10-10T12:02:02.239278"
+}
